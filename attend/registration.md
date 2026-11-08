@@ -13,12 +13,6 @@ hero_darken: true
 
 Participants are welcome to join BioHackathon Europe, either on-site or online, regardless of project submission. Attendance is free, but in-person participants must cover their own travel and accommodation costs. For pricing details, visit the [Venue page](https://biohackathon-europe.org/attend/venue). The review process for in-person participation has now ended. Please note that all in-person participants are required to stay for the whole duration of the BioHackathon, at the event venue.
 
-<div class="buttons">
-  <a class="button is-primary is-size-5" href="https://elixir-events.eventscase.com/attendance/event/index/45836/EN">
-    Register for virtual attendance
-  </a>
-</div>
-
 ## Who can register?
 
 Everyone is encouraged to submit project proposals for BioHackathon Europe, irrespective of affiliation. Although ELIXIR Europe organises and funds this event, participants from industry, SMEs and non-ELIXIR countries or organisations are welcome to join the waiting list for in-person attendance or register to attend virtually.
@@ -28,10 +22,6 @@ If you have any queries about this, please contact <biohackathon-europe@elixir-e
 ## Registration and attendance
 
 Project co-leads were invited to register directly with specific registration instructions. The review process for in-person attendance has now ended and all applicants have been notified of the outcome. Attendance will only be fully confirmed once accepted participants have paid the venue for their accommodation.
-
-### Virtual attendance
-
-Participants wishing to attend virtually may register at any time. At present, we do not expect virtual registration to close ahead of the BioHackathon.
 
 ## Funding
 
