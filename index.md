@@ -46,26 +46,6 @@ More than 200 participants joined the 2026 event in Barcelona and online to work
 
 > ‘The best experience I could have in bioinformatics.’
 
-<div class="my-6" style="border-left:5px solid #ef7b45; padding:8px 0 8px 20px;">
-  <h2 style="margin:0 0 8px;">
-    Discover what we achieved in 2025
-  </h2>
-
-  <p style="margin-bottom:12px;">
-    Explore the projects, collaborations and outcomes from BioHackathon Europe 2025.
-  </p>
-
-  <p style="margin-bottom:0;">
-    <strong>
-      <a href="https://doi.org/10.5281/zenodo.20446860">
-        Read the BioHackathon Europe 2025 report →
-      </a>
-    </strong>
-  </p>
-</div>
-
-Find more reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
-
 <!---
 Images below wrap in a <p> tag. To-do: include images or find another 
 workaround to avoid this, whilst still keeping the file easy to edit.
@@ -104,3 +84,22 @@ The key objective of BioHackathon Europe is to advance the development of an ope
 ## Industry engagement
 BioHackathon Europe welcomes participants from industry and encourages collaboration between academia and commercial partners. Companies interested in contributing to projects or proposing challenges can get in touch via ELIXIR’s Industry and Innovation office. For more information, contact the ELIXIR Outreach Officer, Flora Foltanyi (<flora.foltanyi@elixir-europe.org>).
 
+<div class="my-6" style="border-left:5px solid #ef7b45; padding:8px 0 8px 20px;">
+  <h2 style="margin:0 0 8px;">
+    Discover what we achieved in 2025
+  </h2>
+
+  <p style="margin-bottom:12px;">
+    Explore the projects, collaborations and outcomes from BioHackathon Europe 2025.
+  </p>
+
+  <p style="margin-bottom:0;">
+    <strong>
+      <a href="https://doi.org/10.5281/zenodo.20446860">
+        Read the BioHackathon Europe 2025 report →
+      </a>
+    </strong>
+  </p>
+</div>
+
+Find more reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
