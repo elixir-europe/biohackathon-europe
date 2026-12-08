@@ -6,8 +6,9 @@ description: >
   The tenth BioHackathon Europe takes place from 8 to 12 November 2027 in Chantilly, France.
 layout: page
 show_sidebar: false
-hero_image: /assets/img/heroes/hero-discussion.webp
-hero_darken: true
+hero_image: https://live.staticflickr.com/65535/55669329930_d9508c32ca_b.jpg
+hero_image_position: 50% 64%
+hero_overlay: linear-gradient(to bottom, rgba(20, 20, 20, 0.57) 0%, rgba(20, 20, 20, 0.77) 49%, rgba(20, 20, 20, 0.31) 100%)
 ---
 
 
@@ -39,12 +40,7 @@ More than 200 participants joined the 2026 event in Barcelona and online to work
 - [Explore the 2026 projects](/projects/2026/)
 - [View the event photos](https://www.flickr.com/photos/elixir-europe/albums/72177720337049528/)
 
-<figure style="margin:1.5rem 0;">
-  <a href="https://www.flickr.com/photos/elixir-europe/55669329930/">
-    <img src="https://live.staticflickr.com/65535/55669329930_d9508c32ca_b.jpg" alt="View the 2026 BioHackathon Europe group photo on Flickr" width="1024" height="683" loading="lazy" style="width:100%; height:auto;">
-  </a>
-  <figcaption>BioHackathon Europe 2026 participants at Campus Belloch, near Barcelona. Photo from <a href="https://www.flickr.com/photos/elixir-europe/55669329930/">ELIXIR Europe on Flickr</a>.</figcaption>
-</figure>
+[View the homepage group photo on Flickr](https://www.flickr.com/photos/elixir-europe/55669329930/).
 
 ### What participants said in 2026
 

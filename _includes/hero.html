@@ -1,5 +1,5 @@
-<section id="content" class="hero {% if page.hero_height %} {{ page.hero_height }} {% else %} is-medium {% endif %} is-bold is-primary" {% if page.hero_image %} style="background: url('{{ page.hero_image }}') no-repeat; background-size: cover;background-position: 100% 40%;" {% endif %}>
-    <div class="hero-body {% if page.hero_darken %} hero-darken {% endif %}">
+<section id="content" class="hero {% if page.hero_height %} {{ page.hero_height }} {% else %} is-medium {% endif %} is-bold is-primary" {% if page.hero_image %} style="background: url('{{ page.hero_image }}') no-repeat; background-size: cover; background-position: {{ page.hero_image_position | default: '100% 40%' }};" {% endif %}>
+    <div class="hero-body {% if page.hero_darken %} hero-darken {% endif %}"{% if page.hero_overlay %} style="background: {{ page.hero_overlay }};"{% endif %}>
         <div class="container">
             <h1 class="title is-2">{{ page.title }}</h1>
             <p class="subtitle is-4">{{ page.subtitle }}</p>
