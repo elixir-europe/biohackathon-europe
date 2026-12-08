@@ -1,18 +1,21 @@
 - name: Projects
   dropdown:
-    - name: Project selection
+    - name: 2026 project selection criteria
       link: /projects/project-selection
-    - name: 2026 Projects 
+    - name: 2026 projects
       link: /projects/2026
     - name: Previous BioHackathons
       link: /projects/previous-biohackathons
 - name: Attend
+  link: /attend/
   dropdown:
-    - name: Registration
-      link: /attend/registration
-    - name: Programme
-      link: /attend/programme
-    - name: Venue
+    - name: Attend in 2027
+      link: /attend/
+    - name: 2026 registration
+      link: /attend/registration/
+    - name: 2026 programme
+      link: /attend/programme/
+    - name: 2026 venue
       link: /attend/venue
 - name: About
   link: /about/

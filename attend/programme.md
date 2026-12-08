@@ -1,5 +1,5 @@
 ---
-title: Programme
+title: 2026 programme
 subtitle:
 description: The programme for BioHackathon Europe 2026
 layout: page
@@ -7,6 +7,8 @@ show_sidebar: false
 hero_image: /assets/img/heroes/hero-discussion.webp
 hero_darken: true
 ---
+
+<p>For the next event, see <a href="/attend/">BioHackathon Europe 2027</a>.</p>
 
 <p>
   View the BioHackathon Europe 2026 programme below or
@@ -44,8 +46,6 @@ hero_darken: true
     }
   }
 </style>
-
-<p><em>Details of the programme are subject to change.</em></p>
 
 <!--
 =====================================================

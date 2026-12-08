@@ -1,8 +1,8 @@
 ---
 title: Attend
-subtitle: "Everything you need to know about joining BioHackathon Europe"
+subtitle: "8–12 November 2027, Chantilly, France"
 description: >
-  How to attend BioHackathon Europe 2026
+  Dates and participation updates for BioHackathon Europe 2027
 layout: page
 show_sidebar: false
 hero_image: /assets/img/heroes/hero-attending.webp
@@ -11,32 +11,7 @@ hero_darken: true
 
 BioHackathon Europe is a unique opportunity to collaborate with an international community of bioinformaticians, developers and data experts working at the forefront of life science research. Participants contribute to focused, project-based work that advances open science, from developing tools and standards to improving interoperability and data integration. It's a highly collaborative environment where ideas are rapidly turned into practical outcomes. Whether you propose a project or join an existing team, BioHackathon offers a space to build, learn and connect with others tackling shared challenges in bioinformatics.
 
-Explore the sections below to find out how to take part, plan your attendance and make the most of the event.
-
-<div style="border:1px solid #ddd; border-radius:8px; padding:16px; background:#f9f9f9;">
-<h2>Key dates</h2>
-
-<ul>
-<li><strong>16 March 2026:</strong> Call for project proposals opens</li>
-<li><strong>15 April 2026 (midnight CEST):</strong> Deadline for project proposals</li>
-<li><strong>Late May 2026:</strong> Project selection and notification</li>
-<li><strong>28 June – 20 July 2026:</strong> Expression of interest for in-person participation</li>
-<li><strong>September 2026:</strong> Programme published</li>
-<li><strong>9–13 November 2026:</strong> BioHackathon Europe 2026</li>
-</ul>
-</div>
-
-## Registration
-
-Participants are welcome to join BioHackathon Europe either in person or online. In-person attendance requires an expression of interest and selection process, but virtual participation is open to all. See the [Registration page](/attend/registration/) for full details.
-
-## Plan your visit
-
-BioHackathon Europe 2026 will take place at Campus Belloch, near Barcelona, Spain and accommodation is provided on-site. Participants are responsible for travel and accommodation costs (unless funded). ELIXIR covers catering and event activities. To find out more, see the [Venue page](/attend/venue) for full details.
-
-## Programme
-
-The BioHackathon programme includes project presentations, intensive hacking sessions and collaborative activities throughout the week. The full programme will be published in September 2026. For more, see the [Programme page](/attend/programme/).
+Details of the 2027 call for project proposals, registration, programme and venue will be added here as they are announced.
 
 ## Contact
 

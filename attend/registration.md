@@ -1,5 +1,5 @@
 ---
-title: Registration
+title: 2026 registration
 subtitle: ""
 description: >
   When and how to register for BioHackathon Europe 2026
@@ -9,19 +9,11 @@ hero_image: /assets/img/heroes/hero-flipchart-hall.webp
 hero_darken: true
 ---
 
-## In-person and virtual registration
+Registration for BioHackathon Europe 2026 has closed. For updates on the next event, see [BioHackathon Europe 2027](/attend/).
 
-Participants are welcome to join BioHackathon Europe, either on-site or online, regardless of project submission. Attendance is free, but in-person participants must cover their own travel and accommodation costs. For pricing details, visit the [Venue page](https://biohackathon-europe.org/attend/venue). The review process for in-person participation has now ended. Please note that all in-person participants are required to stay for the whole duration of the BioHackathon, at the event venue.
+For the Barcelona event, participants could attend in person or online regardless of whether they had submitted a project. Attendance was free, and in-person participants were required to stay at the venue for the full event. Project co-leads registered directly. Other applicants were notified after the review, and accepted participants confirmed their place by paying the venue for accommodation.
 
-## Who can register?
-
-Everyone is encouraged to submit project proposals for BioHackathon Europe, irrespective of affiliation. Although ELIXIR Europe organises and funds this event, participants from industry, SMEs and non-ELIXIR countries or organisations are welcome to join the waiting list for in-person attendance or register to attend virtually.
-
-If you have any queries about this, please contact <biohackathon-europe@elixir-europe.org>.
-
-## Registration and attendance
-
-Project co-leads were invited to register directly with specific registration instructions. The review process for in-person attendance has now ended and all applicants have been notified of the outcome. Attendance will only be fully confirmed once accepted participants have paid the venue for their accommodation.
+The funding and attendance information below applies to the 2026 event.
 
 ## Funding
 

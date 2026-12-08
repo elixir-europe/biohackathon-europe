@@ -1,7 +1,7 @@
 ---
-title: Venue
+title: 2026 venue
 subtitle: Campus Belloch, Barcelona
-description: The 2026 BioHackathon Europe will be held at Campus Belloch, near Barcelona.
+description: Campus Belloch, the venue for BioHackathon Europe 2026 near Barcelona.
 layout: page
 show_sidebar: false
 hero_image: /assets/img/heroes/hero-venue.webp
@@ -11,13 +11,13 @@ redirect_from:
   - /venue
 ---
 
+BioHackathon Europe 2026 took place at Campus Belloch near Barcelona. For updates on the next event, see [BioHackathon Europe 2027](/attend/).
+
 ## Campus Belloch
 
-We are pleased to confirm that the 2026 BioHackathon will be held at Campus Belloch, which is approximately 30 minutes from Barcelona. Set within a 200-hectare estate, the venue is surrounded by greenery and includes a private park, providing a calm environment well suited to both focused collaboration and relaxation.
+Campus Belloch is approximately 30 minutes from Barcelona. Set within a 200-hectare estate, the venue is surrounded by greenery and includes a private park, providing a calm environment well suited to both focused collaboration and relaxation.
 
 Surrounded by forests and forest nurseries, and framed by mountains and sea, environmental preservation is a core principle of the Campus. Its minimalist architecture has been designed to work in harmony with the natural surroundings, with sustainability as a key priority.
-
-We look forward to welcoming participants to Campus Belloch for a week of productive work, networking and informal social activities.
 
 ![A lounge in Campus Belloch](/assets/img/venue-lounge.webp){: .column .is-one-third}
 ![A meeting room at Campus Belloch](/assets/img/venue-meeting-room.webp){: .column .is-one-third}
@@ -35,23 +35,23 @@ Campus Belloch offers a range of indoor and outdoor facilities.
 
 ## Accommodation
 
-Participants will be accommodated in single rooms. All prices include VAT.
+Participants stayed in single rooms. The 2026 price included VAT.
 
 | Room arrangement | Price for 4 nights per person |
 | ---------------- | ----------------------------- |
 | Single room      | €680 (including VAT)          |
 
-Accommodation costs must be paid before the event. Participants will be asked to pay the venue directly by credit card. Campus Belloch will send a payment link and instructions by email.
+Participants paid the venue directly by credit card before the event using a payment link sent by Campus Belloch.
 
-ELIXIR will cover the costs of catering, meeting room hire and any social activities during the event.
+ELIXIR covered the costs of catering, meeting rooms and social activities during the event.
 
 ## Booking process
 
-Once you have successfully registered for the face-to-face event, your accommodation will be automatically booked at the venue.
+Accommodation at the venue was booked automatically for confirmed in-person participants.
 
 ## Cancellation policy
 
-Cancellations are permitted up to one month before the event (by **9 October**), by contacting <biohackathon-europe@elixir-europe.org>. Please note that cancellations after this date, or failure to attend the event, will result in full payment being required, even if you are a funded attendee.
+The 2026 cancellation deadline was **9 October 2026**. Cancellations after that date and failure to attend were subject to full payment, including for funded attendees.
 
 ## Travel
 
@@ -100,4 +100,3 @@ Campus Belloch is approximately 60 minutes by car from central Barcelona.
 * Cardedeu train station: +34 938 46 01 01  
 * Granollers train station: +34 938 70 30 28  
 
-Please plan your journey in advance using Google Maps.
