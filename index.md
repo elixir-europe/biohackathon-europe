@@ -40,8 +40,6 @@ More than 200 participants joined the 2026 event in Barcelona and online to work
 - [Explore the 2026 projects](/projects/2026/)
 - [View the event photos](https://www.flickr.com/photos/elixir-europe/albums/72177720337049528/)
 
-[View the homepage group photo on Flickr](https://www.flickr.com/photos/elixir-europe/55669329930/).
-
 ### What participants said in 2026
 
 > ‘Best way to push forward projects, in a safe, inspiring, fun and non-competitive environment.’
