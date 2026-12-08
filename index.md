@@ -24,11 +24,11 @@ The tenth BioHackathon Europe will take place from **8 to 12 November 2027** in 
 <p>These timings are provisional and subject to change.</p>
 
 <ul>
-<li><strong>March</strong> – Call for project proposals opens</li>
-<li><strong>April</strong> – Project proposal deadline</li>
-<li><strong>May</strong> – Project selection and notification</li>
-<li><strong>June–July</strong> – Expressions of interest for in-person participation</li>
-<li><strong>September</strong> – Programme published</li>
+<li><strong>March:</strong> Call for project proposals opens</li>
+<li><strong>April:</strong> Project proposal deadline</li>
+<li><strong>May:</strong> Project selection and notification</li>
+<li><strong>June–July:</strong> Expressions of interest for in-person participation</li>
+<li><strong>September:</strong> Programme published</li>
 </ul>
 </div>
 
@@ -48,9 +48,11 @@ More than 200 participants joined the 2026 event in Barcelona and online to work
 
 > ‘The best experience I could have in bioinformatics.’
 
-Read more feedback in the [2026 event recap](https://elixir-europe.org/news/biohackathon-europe-2026-week-collaboration-advance-life-science-research).
+## Discover what we achieved in 2025
 
-Find earlier reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
+[Read the BioHackathon Europe 2025 report](https://doi.org/10.5281/zenodo.20446860).
+
+Find more reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
 
 <!---
 Images below wrap in a <p> tag. To-do: include images or find another 
