@@ -40,9 +40,19 @@ More than 200 participants joined the 2026 event in Barcelona and online to work
 - [View the event photos](https://www.flickr.com/photos/elixir-europe/albums/72177720337049528/)
 
 <figure style="margin:1.5rem 0;">
-  <img src="/assets/img/heroes/hero-2026.webp" alt="BioHackathon Europe 2026 participants gathered outdoors at Campus Belloch" width="3000" height="1200" loading="lazy" style="width:100%; height:auto;">
-  <figcaption>BioHackathon Europe 2026 participants at Campus Belloch, near Barcelona.</figcaption>
+  <a href="https://www.flickr.com/photos/elixir-europe/55669329930/">
+    <img src="https://live.staticflickr.com/65535/55669329930_d9508c32ca_b.jpg" alt="View the 2026 BioHackathon Europe group photo on Flickr" width="1024" height="683" loading="lazy" style="width:100%; height:auto;">
+  </a>
+  <figcaption>BioHackathon Europe 2026 participants at Campus Belloch, near Barcelona. Photo from <a href="https://www.flickr.com/photos/elixir-europe/55669329930/">ELIXIR Europe on Flickr</a>.</figcaption>
 </figure>
+
+### What participants said in 2026
+
+> ‘Best way to push forward projects, in a safe, inspiring, fun and non-competitive environment.’
+
+> ‘The best experience I could have in bioinformatics.’
+
+Read more feedback in the [2026 event recap](https://elixir-europe.org/news/biohackathon-europe-2026-week-collaboration-advance-life-science-research).
 
 Find earlier reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
 
@@ -84,19 +94,3 @@ The key objective of BioHackathon Europe is to advance the development of an ope
 ## Industry engagement
 BioHackathon Europe welcomes participants from industry and encourages collaboration between academia and commercial partners. Companies interested in contributing to projects or proposing challenges can get in touch via ELIXIR’s Industry and Innovation office. For more information, contact the ELIXIR Outreach Officer, Flora Foltanyi (<flora.foltanyi@elixir-europe.org>).
 
-## What participants say
-
-> 'The BioHackathon was one of the best work events I have attended, with a great balance of actively learning from others, contributing your own expertise and networking within an incredibly welcoming and collaborative community.'
->
-> _BioHackathon Europe participant_
-{: .mb-5}
-
-> 'Attending the BioHackathon gave me the chance to work on my ambitious, high-risk project with the help of experts in the field. As an early-career researcher, the opportunity to lead a group has given me valuable experience and a career boost.'
->
-> _Early-career researcher_
-{: .mb-5}
-
-> 'It was an amazing experience ... Two teams embraced our challenge to demonstrate the validity of edge computing. We reached our goal of connecting with the bioinformatics community and creating awareness for a new technology. No doubt we will participate in the future.'
->
-> _Natalia Jimenez, Atos_
-{: .mb-6}
