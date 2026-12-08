@@ -1,14 +1,14 @@
 ---
 title: BioHackathon Europe
 subtitle: >
-  9–13 November 2026<br>Barcelona<br><a href="https://twitter.com/hashtag/BioHackEU26" class="is-size-6">#BioHackEU26</a>
+  8–12 November 2027<br>Chantilly, France
 description: >
-  Find out about the 2026 BioHackathon Europe, where hackers get together to make life science research easier.
+  The tenth BioHackathon Europe takes place from 8 to 12 November 2027 in Chantilly, France.
 layout: page
 show_sidebar: false
-hero_image: /assets/img/heroes/hero-2026.webp
-hero_darken: true
-  </div>
+hero_image: https://live.staticflickr.com/65535/55669329930_d9508c32ca_b.jpg
+hero_image_position: 50% 64%
+hero_overlay: linear-gradient(to bottom, rgba(20, 20, 20, 0.57) 0%, rgba(20, 20, 20, 0.77) 49%, rgba(20, 20, 20, 0.31) 100%)
 ---
 
 
@@ -16,42 +16,55 @@ hero_darken: true
 
 BioHackathon Europe is an annual event that brings together bioinformaticians and computational biologists from around the world. It’s organised by [ELIXIR Europe](https://elixir-europe.org/) and offers an intense week of hacking, with participants working on diverse and exciting projects. BioHackathon is a community-driven event, providing an opportunity for members of the life sciences community to meet and work together on topics of common interest. The goal is to create code that addresses challenges in bioinformatics research.
 
-The next BioHackathon will take place at Campus Belloch in Barcelona from 9 to 13 November 2026 (see the [Venue page](https://biohackathon-europe.org/attend/venue). Remote participation is possible, but the event is primarily designed to be in person, and projects are required to include active on-site involvement. 
+The tenth BioHackathon Europe will take place from **8 to 12 November 2027** in **Chantilly, France**.
 
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px; background:#f9f9f9;">
-<h2>Key dates</h2>
+<h2>Key dates for 2027</h2>
+
+<p>These timings are provisional and subject to change.</p>
 
 <ul>
-<li><strong>16 March 2026:</strong> Call for project proposals opens</li>
-<li><strong>15 April 2026 (midnight CEST):</strong> Deadline for project proposals</li>
-<li><strong>Late May 2026:</strong> Project selection and notification</li>
-<li><strong>29 June – 20 July 2026:</strong> Expression of interest for in-person participation</li>
-<li><strong>September 2026:</strong> Programme published</li>
-<li><strong>9–13 November 2026:</strong> BioHackathon Europe 2026</li>
+<li><strong>March:</strong> Call for project proposals opens</li>
+<li><strong>April:</strong> Project proposal deadline</li>
+<li><strong>May:</strong> Project selection and notification</li>
+<li><strong>June–July:</strong> Expressions of interest for in-person participation</li>
+<li><strong>September:</strong> Programme published</li>
 </ul>
 </div>
 
-<div class="my-6" style="border-left:5px solid #ef7b45; padding:8px 0 8px 20px;">
-  <p style="margin-bottom:6px; color:#555; font-size:0.875rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase;">
-    Newly published
-  </p>
+## Highlights from BioHackathon Europe 2026
 
+More than 200 participants joined the 2026 event in Barcelona and online to work on 31 projects.
+
+- [Read the 2026 event recap](https://elixir-europe.org/news/biohackathon-europe-2026-week-collaboration-advance-life-science-research)
+- [Explore the 2026 projects](/projects/2026/)
+- [View the event photos](https://www.flickr.com/photos/elixir-europe/albums/72177720337049528/)
+
+### What participants said in 2026
+
+> ‘Best way to push forward projects, in a safe, inspiring, fun and non-competitive environment.’
+
+> ‘The best experience I could have in bioinformatics.’
+
+<div class="my-6" style="border-left:5px solid #ef7b45; padding:8px 0 8px 20px;">
   <h2 style="margin:0 0 8px;">
     Discover what we achieved in 2025
   </h2>
 
   <p style="margin-bottom:12px;">
-    Explore the projects, collaborations and outcomes from the last BioHackathon Europe event.
+    Explore the projects, collaborations and outcomes from BioHackathon Europe 2025.
   </p>
 
   <p style="margin-bottom:0;">
     <strong>
       <a href="https://doi.org/10.5281/zenodo.20446860">
-        Read the BioHackathon Europe 2025 Report →
+        Read the BioHackathon Europe 2025 report →
       </a>
     </strong>
   </p>
 </div>
+
+Find more reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
 
 <!---
 Images below wrap in a <p> tag. To-do: include images or find another 
@@ -91,21 +104,3 @@ The key objective of BioHackathon Europe is to advance the development of an ope
 ## Industry engagement
 BioHackathon Europe welcomes participants from industry and encourages collaboration between academia and commercial partners. Companies interested in contributing to projects or proposing challenges can get in touch via ELIXIR’s Industry and Innovation office. For more information, contact the ELIXIR Outreach Officer, Flora Foltanyi (<flora.foltanyi@elixir-europe.org>).
 
-  **View the [industry flyer](/assets/pdf/BioHackEU26flyer.pdf).**
-
-## What participants say
-
-> 'The BioHackathon was one of the best work events I have attended, with a great balance of actively learning from others, contributing your own expertise and networking within an incredibly welcoming and collaborative community.'
->
-> _BioHackathon Europe participant_
-{: .mb-5}
-
-> 'Attending the BioHackathon gave me the chance to work on my ambitious, high-risk project with the help of experts in the field. As an early-career researcher, the opportunity to lead a group has given me valuable experience and a career boost.'
->
-> _Early-career researcher_
-{: .mb-5}
-
-> 'It was an amazing experience ... Two teams embraced our challenge to demonstrate the validity of edge computing. We reached our goal of connecting with the bioinformatics community and creating awareness for a new technology. No doubt we will participate in the future.'
->
-> _Natalia Jimenez, Atos_
-{: .mb-6}
