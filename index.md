@@ -7,7 +7,7 @@ description: >
 layout: page
 show_sidebar: false
 hero_image: https://live.staticflickr.com/65535/55669329930_d9508c32ca_b.jpg
-hero_image_position: 50% 41%
+hero_image_position: 50% 45%
 hero_overlay: linear-gradient(to bottom, rgba(20, 20, 20, 0.57) 0%, rgba(20, 20, 20, 0.77) 49%, rgba(20, 20, 20, 0.31) 100%)
 ---
 
