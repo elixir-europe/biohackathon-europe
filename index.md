@@ -15,7 +15,7 @@ hero_darken: true
 
 BioHackathon Europe is an annual event that brings together bioinformaticians and computational biologists from around the world. It’s organised by [ELIXIR Europe](https://elixir-europe.org/) and offers an intense week of hacking, with participants working on diverse and exciting projects. BioHackathon is a community-driven event, providing an opportunity for members of the life sciences community to meet and work together on topics of common interest. The goal is to create code that addresses challenges in bioinformatics research.
 
-The tenth BioHackathon Europe will take place from **8 to 12 November 2027** in **Chantilly, France**. Check the [Attend page](/attend/) for updates on how to take part.
+The tenth BioHackathon Europe will take place from **8 to 12 November 2027** in **Chantilly, France**.
 
 ## Highlights from BioHackathon Europe 2026
 
