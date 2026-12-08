@@ -8,15 +8,6 @@
       link: /projects/previous-biohackathons
 - name: Attend
   link: /attend/
-  dropdown:
-    - name: Attend in 2027
-      link: /attend/
-    - name: 2026 registration
-      link: /attend/registration/
-    - name: 2026 programme
-      link: /attend/programme/
-    - name: 2026 venue
-      link: /attend/venue
 - name: About
   link: /about/
   dropdown:
