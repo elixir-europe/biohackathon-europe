@@ -17,6 +17,20 @@ BioHackathon Europe is an annual event that brings together bioinformaticians an
 
 The tenth BioHackathon Europe will take place from **8 to 12 November 2027** in **Chantilly, France**.
 
+<div style="border:1px solid #ddd; border-radius:8px; padding:16px; background:#f9f9f9;">
+<h2>Key dates for 2027</h2>
+
+<p>These timings are provisional and subject to change.</p>
+
+<ul>
+<li><strong>March</strong> – Call for project proposals opens</li>
+<li><strong>April</strong> – Project proposal deadline</li>
+<li><strong>May</strong> – Project selection and notification</li>
+<li><strong>June–July</strong> – Expressions of interest for in-person participation</li>
+<li><strong>September</strong> – Programme published</li>
+</ul>
+</div>
+
 ## Highlights from BioHackathon Europe 2026
 
 More than 200 participants joined the 2026 event in Barcelona and online to work on 31 projects.
