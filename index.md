@@ -46,9 +46,23 @@ More than 200 participants joined the 2026 event in Barcelona and online to work
 
 > ‘The best experience I could have in bioinformatics.’
 
-## Discover what we achieved in 2025
+<div class="my-6" style="border-left:5px solid #ef7b45; padding:8px 0 8px 20px;">
+  <h2 style="margin:0 0 8px;">
+    Discover what we achieved in 2025
+  </h2>
 
-[Read the BioHackathon Europe 2025 report](https://doi.org/10.5281/zenodo.20446860).
+  <p style="margin-bottom:12px;">
+    Explore the projects, collaborations and outcomes from BioHackathon Europe 2025.
+  </p>
+
+  <p style="margin-bottom:0;">
+    <strong>
+      <a href="https://doi.org/10.5281/zenodo.20446860">
+        Read the BioHackathon Europe 2025 report →
+      </a>
+    </strong>
+  </p>
+</div>
 
 Find more reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
 

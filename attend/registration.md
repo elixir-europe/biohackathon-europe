@@ -11,7 +11,11 @@ hero_darken: true
 
 Registration for BioHackathon Europe 2026 has closed. For updates on the next event, see [BioHackathon Europe 2027](/attend/).
 
-For the Barcelona event, participants could attend in person or online regardless of whether they had submitted a project. Attendance was free, and in-person participants were required to stay at the venue for the full event. Project co-leads registered directly. Other applicants were notified after the review, and accepted participants confirmed their place by paying the venue for accommodation.
+For the Barcelona event, participants could attend in person or online regardless of whether they had submitted a project. Attendance was free. In-person participants were responsible for their travel and accommodation costs unless they received funding, and were required to stay at the venue for the full event. Project co-leads registered directly. Other applicants were notified after the review, and accepted participants confirmed their place by paying the venue for accommodation.
+
+Project proposals were open to everyone, regardless of affiliation. Participants from industry, SMEs and countries or organisations outside ELIXIR could join the waiting list for in-person attendance or register to attend online.
+
+For queries about the 2026 event, contact <biohackathon-europe@elixir-europe.org>.
 
 The funding and attendance information below applies to the 2026 event.
 
