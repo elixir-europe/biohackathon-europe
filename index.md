@@ -39,6 +39,11 @@ More than 200 participants joined the 2026 event in Barcelona and online to work
 - [Explore the 2026 projects](/projects/2026/)
 - [View the event photos](https://www.flickr.com/photos/elixir-europe/albums/72177720337049528/)
 
+<figure style="margin:1.5rem 0;">
+  <img src="/assets/img/heroes/hero-2026.webp" alt="BioHackathon Europe 2026 participants gathered outdoors at Campus Belloch" width="3000" height="1200" loading="lazy" style="width:100%; height:auto;">
+  <figcaption>BioHackathon Europe 2026 participants at Campus Belloch, near Barcelona.</figcaption>
+</figure>
+
 Find earlier reports and resources in [Previous BioHackathons](/projects/previous-biohackathons/).
 
 <!---
